@@ -1,2 +1,2 @@
-# ELEC3-Nodejs-Yanquiling
+# ELEC3-Nodejs-Activities-Yanquiling
 

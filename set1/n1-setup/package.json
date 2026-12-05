@@ -1,0 +1,17 @@
+{
+  "name": "n1-setup",
+  "version": "1.0.0",
+  "description": "ELEC 3 N1 - Project setup and package management",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Kimber Yanquiling",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^4.1.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
